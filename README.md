@@ -91,6 +91,10 @@ http://127.0.0.1:4186/
 
 This site is designed to run from the repository root on GitHub Pages with no build step.
 
+## Current connected legal workflow
+
+The 4 November 2026 connection to [Australian Household Bill Check](https://auraofintelligence.github.io/household-bill-check/) adds a practical starting point for contract and fee questions. The [Your Relevance questionnaire](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/pages/your-relevance.html) and [Australian Legal Engine](https://github.com/auraofintelligence/australian-legal-engine) remain distinct research and offline retrieval tools. Exported questions and notes require current official sources and human review, not automated legal conclusions.
+
 ## Related public pages
 
 - [How to Use Markdown with AI](https://auraofintelligence.github.io/how-to-use-md-with-ai/) - explains the wider Markdown-first and public/private pattern.
